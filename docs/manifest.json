@@ -1,0 +1,11 @@
+{
+  "coverage": "2010-2023",
+  "observations": 77965,
+  "units": 5570,
+  "sources": "docs/DADOS.md",
+  "sha256": {
+    "web/data.json": "eb9d95523e09dc84a2b7780f70eafb5fb95cac869b60b52e0ca23e846637600e",
+    "data/processed/ipca_mensal_sidra.csv": "a2524c3cf531090103c34937edf8195078425b9d1bd5fd266ac7ca19b74257dc",
+    "source_workbook_not_distributed": "7bf207208d08805eed3d74ad8e71a5967ea7eb333be0adf007d4942c1697e47a"
+  }
+}
