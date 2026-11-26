@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entenda o PIB dos municípios brasileiros com exemplos, gráficos e explicações baseadas em dados públicos de 2010 a 2023.">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>PIB dos Municípios · Explorador</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="refinements.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Ir ao conteúdo</a>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Página inicial"><span class="brand-mark">↗</span><span><b>Dados em contexto</b><small>Explorador do PIB municipal</small></span></a>
+    <div class="source-badge"><span class="live-dot"></span> Dados IBGE · 2010–2023</div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="side-heading">EXPLORE</div><nav id="topic-nav" aria-label="Tópicos da análise"></nav>
+      <div class="sidebar-note"><span class="note-icon">i</span><p>Escolha um tópico. A explicação muda junto com os filtros.</p></div>
+      <div class="side-source">Fonte: IBGE · PIB dos Municípios<br>Preços corrigidos pelo IPCA</div>
+    </aside>
+    <main class="main-content">
+      <div class="page-heading"><div><div class="eyebrow">PAINEL EXPLICATIVO</div><h1 id="page-title">PIB dos municípios, sem complicação</h1><p id="page-subtitle">Explore os dados e entenda o que cada comparação permite concluir.</p></div><button id="reset-button" class="reset-button">Limpar filtros <span>↺</span></button></div>
+      <section class="filter-panel" aria-label="Filtros">
+        <label>Ano<select id="year-filter"></select></label>
+        <label>Região<select id="region-filter"><option value="">Todas as regiões</option></select></label>
+        <label>Estado<select id="state-filter"><option value="">Todos os estados</option></select></label>
+        <label class="city-filter">Município<input id="city-filter" list="city-options" placeholder="Digite para buscar"><datalist id="city-options"></datalist></label>
+        <div class="filter-count" id="filter-count"></div>
+      </section>
+      <div id="revision-note" class="revision-note"><span>!</span><p><b>Nota sobre os anos finais:</b> o IBGE informa que os dados de 2022 e 2023 podem ser revisados. A base também usa referências populacionais diferentes nesses anos. Consulte “Como ler” para entender esse limite.</p></div>
+      <div id="welcome"></div><div class="actions"><button id="export-csv">Baixar dados deste recorte</button><button id="print-report">Imprimir explicação</button></div><section id="content" tabindex="-1" aria-live="polite"><p role="status">Carregando a base municipal…</p></section>
+      <footer><span>PIB per capita não é salário nem renda média.</span><span>Projeto acadêmico · análise descritiva, sem inferência causal</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+  <script src="experience.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+:root{--ink:#172f45;--muted:#50657c;--line:#dce5ed;--bg:#f2f6fa}
+body{font:16px/1.65 system-ui,"Segoe UI",sans-serif}
+button,input,select{font-family:inherit!important}
+.main-content{max-width:1600px;padding:32px}
+.page-heading h1{font:800 clamp(25px,3vw,38px)/1.2 system-ui;letter-spacing:-1px}
+.page-heading p,.content-heading p,.story-card p,.definition p{font-size:16px;color:#435970}
+.topic-button{font-size:14px;min-height:46px}.filter-panel label{font-size:14px}.filter-panel select,.filter-panel input{font-size:15px;height:44px}
+.kpi-label,.kpi-detail,.panel-title p,.legend,.filter-count{font-size:13px;color:#526880}
+.kpi-value{font-size:clamp(18px,1.9vw,27px);white-space:normal;line-height:1.4;overflow-wrap:anywhere}
+.story-card{padding:24px;border-left-width:5px}.story-card h3,.panel-title h3{font-size:18px}.story-card .caveat{font-size:14px;color:#53677d}
+.content-heading h2{font-size:24px}.data-table,.city-link{font-size:14px}.data-table th{font-size:13px}.data-table td{padding:12px 8px}
+.revision-note{font-size:14px;line-height:1.6}.side-source,footer{font-size:12px;color:#52667d}
+.welcome{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;background:#123b55;color:white;border-radius:20px;padding:30px;margin:24px 0}
+.welcome h2{font-size:28px;line-height:1.25;margin:10px 0}.welcome p{color:#e0ecf5;margin:0}.welcome .eyebrow{color:#9ce0d2}
+.welcome ol{margin:0;padding-left:22px;align-self:center}.welcome li{margin:14px 0}
+.lesson{background:#fff;border:1px solid var(--line);border-top:4px solid #247b77;border-radius:14px;padding:24px;margin:20px 0}
+.lesson h2{font-size:23px;line-height:1.35;margin:8px 0}.lesson p{color:#405971}
+.eyebrow{font-size:12px;color:#526d83}.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;margin:15px 0}
+.actions button,.reset-button{background:white;color:#174f70;border:1px solid #b8cad8;padding:10px 16px;border-radius:9px;font-size:14px;cursor:pointer}
+button:hover{filter:brightness(.96)}:focus-visible{outline:3px solid #217c9d;outline-offset:4px}
+.evidence,.chart-values{margin:20px 0;padding:18px;background:white;border:1px solid var(--line);border-radius:12px}
+summary{cursor:pointer;font-size:15px;font-weight:650;color:#1b5872}.evidence p,.chart-values p{font-size:14px;color:#52677e}
+.method-note{background:#e9f2f4;border-radius:12px;padding:20px;font-size:14px;color:#365568;margin:24px 0}
+.simulator input{width:100%;margin:20px 0;accent-color:#247b77}.simulator output{display:block;background:#e8f5ef;padding:20px;border-radius:12px;color:#234c42}
+.skip-link{position:absolute;left:12px;top:-70px;z-index:20;background:white;padding:10px}.skip-link:focus{top:12px}
+.chart{height:320px}.chart.short{height:290px}#municipality-chart{height:660px}.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.definition b{font-size:17px}.definition{padding:20px}.table-wrap{max-height:430px}
+@media(max-width:1100px){.grid-2{grid-template-columns:1fr}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.main-content{padding:24px}}
+@media(max-width:780px){.welcome{grid-template-columns:1fr;padding:22px;gap:10px}.welcome h2{font-size:25px}.main-content{padding:20px 14px}.topic-button{font-size:13px}.filter-panel label{flex:1 1 44%}.filter-panel select,.filter-panel input{min-width:0}.page-heading{display:block}.reset-button{font-size:14px;margin-top:12px}.lesson{padding:18px}.kpi-grid{grid-template-columns:1fr 1fr}.chart{height:300px}.source-badge{font-size:12px}.topbar{padding:0 14px}.brand small{font-size:11px}.source-badge{display:none}}
+@media print{.sidebar,.filter-panel,.actions,.reset-button,.topbar,.welcome{display:none}.app-shell{display:block}.main-content{padding:0}.grid-2{display:block}.panel,.lesson,.story-card,.kpi-card{box-shadow:none;break-inside:avoid}.chart{max-width:100%}.evidence{display:none}body{background:white}.kpi-grid{grid-template-columns:repeat(2,1fr)}}
