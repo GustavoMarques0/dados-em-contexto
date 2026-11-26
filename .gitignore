@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
+data/raw/
+data/processed/pib_municipal_tratado.csv
+outputs/
+dist/
+*.log
+.codex/
+.agents/
+scripts/upgrade_project.py
+filmes/
