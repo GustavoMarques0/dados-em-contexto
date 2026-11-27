@@ -1,10 +1,29 @@
 # Dados em contexto
 
-Explorador didático do PIB dos municípios brasileiros. Uma aplicação web em português que transforma filtros e indicadores em perguntas, exemplos e explicações verificáveis.
+Explorador didático do PIB dos municípios brasileiros. A aplicação transforma filtros e indicadores em perguntas, gráficos e explicações em linguagem simples.
 
-**Cobertura:** 2010–2023 · 77.965 observações · 5.570 unidades territoriais da base do IBGE.
+**[Abrir o painel online](https://gustavomarques0.github.io/dados-em-contexto/)** · **Fonte:** IBGE · **Período:** 2010–2023 · **Cobertura:** 77.965 observações e 5.570 municípios.
 
-![Painel com explicação e comparação entre regiões](docs/painel.jpg)
+## Prévia do painel
+
+Resumo do Brasil com mediana, média e uma explicação automática do que mudou no ano selecionado:
+
+![Visão geral do painel, com indicadores e explicação sobre o PIB per capita municipal](docs/screenshots/visao-geral.jpg)
+
+<table>
+  <tr>
+    <th>Comparação entre regiões</th>
+    <th>Ranking de municípios</th>
+  </tr>
+  <tr>
+    <td><img src="docs/painel.jpg" alt="Medianas e trajetórias do PIB per capita por região" width="100%"></td>
+    <td><img src="docs/screenshots/municipios.jpg" alt="Maiores e menores valores de PIB per capita entre os municípios" width="100%"></td>
+  </tr>
+  <tr>
+    <td>Compare as regiões e veja como os valores mudaram ao longo do tempo.</td>
+    <td>Explore os maiores e menores valores e selecione uma cidade para entender o resultado.</td>
+  </tr>
+</table>
 
 ## O que você pode fazer
 
@@ -18,7 +37,7 @@ Explorador didático do PIB dos municípios brasileiros. Uma aplicação web em 
 
 Os textos são determinísticos. Não há API paga, cadastro, envio de dados ou consumo de tokens durante o uso.
 
-## Abrir a aplicação
+## Rodar localmente
 
 Instale Python 3.10 ou posterior. Com o repositório baixado, execute na pasta principal:
 
@@ -34,14 +53,11 @@ Alternativa para hospedagem estática:
 
 Não abra index.html diretamente: o navegador precisa de um servidor para carregar data.json.
 
-## Publicar no GitHub e GitHub Pages
+## GitHub Pages
 
-1. Crie um repositório vazio na sua conta. Extraia o pacote `dist/dados-em-contexto-github.zip` e envie seu conteúdo, incluindo `.github` e `web/data.json`. Não envie apenas o ZIP: o GitHub precisa dos arquivos extraídos. Ao usar Git diretamente na pasta original, o `.gitignore` exclui caches, arquivos brutos, relatórios locais, configurações privadas e o projeto independente de filmes.
-2. Para mostrar o site, abra Settings → Pages e selecione GitHub Actions como fonte.
-3. Em Actions, execute manualmente “Publicar no GitHub Pages”. A publicação ocorre somente quando você aciona esse fluxo.
-4. O endereço publicado aparecerá no ambiente github-pages do repositório.
+O painel deste repositório está publicado em [GitHub Pages](https://gustavomarques0.github.io/dados-em-contexto/). Para publicar uma cópia em outro repositório, selecione **GitHub Actions** em Settings → Pages e acione **Publicar no GitHub Pages** na aba Actions.
 
-A automação “Verificar projeto” roda os testes em pushes e pull requests. Nenhum serviço externo de backend é necessário. Não existe repositório remoto predefinido neste projeto.
+A automação “Verificar projeto” roda as verificações em pushes e pull requests. Nenhum serviço externo de backend é necessário.
 
 ## Reproduzir a análise
 
@@ -97,3 +113,4 @@ As notas da edição utilizada sinalizam possibilidade de revisão em 2022–202
     data/processed/       cache versionado do IPCA
 
 Os dados são atribuídos ao IBGE. Este projeto não altera os direitos sobre as fontes. Não foi escolhida uma licença aberta para o código: essa decisão cabe ao autor antes de autorizar redistribuição por terceiros.
+
