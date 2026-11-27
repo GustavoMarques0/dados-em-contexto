@@ -10,20 +10,17 @@ Resumo do Brasil com mediana, média e uma explicação automática do que mudou
 
 ![Visão geral do painel, com indicadores e explicação sobre o PIB per capita municipal](docs/screenshots/visao-geral.jpg)
 
-<table>
-  <tr>
-    <th>Comparação entre regiões</th>
-    <th>Ranking de municípios</th>
-  </tr>
-  <tr>
-    <td><img src="docs/painel.jpg" alt="Medianas e trajetórias do PIB per capita por região" width="100%"></td>
-    <td><img src="docs/screenshots/municipios.jpg" alt="Maiores e menores valores de PIB per capita entre os municípios" width="100%"></td>
-  </tr>
-  <tr>
-    <td>Compare as regiões e veja como os valores mudaram ao longo do tempo.</td>
-    <td>Explore os maiores e menores valores e selecione uma cidade para entender o resultado.</td>
-  </tr>
-</table>
+### Comparação entre regiões
+
+Compare as medianas e veja como os valores mudaram ao longo do tempo.
+
+![Comparação regional do PIB per capita, com valores por território e trajetória das regiões](docs/painel.jpg)
+
+### Ranking dos municípios
+
+Explore os maiores e menores valores e selecione uma cidade para entender o resultado.
+
+![Ranking municipal com os maiores e menores valores de PIB per capita](docs/screenshots/municipios.jpg)
 
 ## O que você pode fazer
 
@@ -113,4 +110,3 @@ As notas da edição utilizada sinalizam possibilidade de revisão em 2022–202
     data/processed/       cache versionado do IPCA
 
 Os dados são atribuídos ao IBGE. Este projeto não altera os direitos sobre as fontes. Não foi escolhida uma licença aberta para o código: essa decisão cabe ao autor antes de autorizar redistribuição por terceiros.
-
