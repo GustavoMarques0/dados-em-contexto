@@ -8,19 +8,19 @@ Explorador didático do PIB dos municípios brasileiros. A aplicação transform
 
 Resumo do Brasil com mediana, média e uma explicação automática do que mudou no ano selecionado:
 
-![Visão geral do painel, com indicadores e explicação sobre o PIB per capita municipal](docs/screenshots/visao-geral.jpg)
+![Visão geral do painel, com indicadores e explicação sobre o PIB per capita municipal](visao-geral.jpg)
 
 ### Comparação entre regiões
 
 Compare as medianas e veja como os valores mudaram ao longo do tempo.
 
-![Comparação regional do PIB per capita, com valores por território e trajetória das regiões](docs/painel.jpg)
+![Comparação regional do PIB per capita, com valores por território e trajetória das regiões](painel.jpg)
 
 ### Ranking dos municípios
 
 Explore os maiores e menores valores e selecione uma cidade para entender o resultado.
 
-![Ranking municipal com os maiores e menores valores de PIB per capita](docs/screenshots/municipios.jpg)
+![Ranking municipal com os maiores e menores valores de PIB per capita](municipios.jpg)
 
 ## O que você pode fazer
 
